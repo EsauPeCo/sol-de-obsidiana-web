@@ -7,6 +7,8 @@ Ixél recorre la sala del templo y reúne los tres Fragmentos de Tonalli.
 
 ## Controles
 
+Haz clic sobre el juego para darle el foco (el navegador también activa el sonido después de ese primer clic).
+
 - A/D o flechas: mover
 - Espacio: saltar
 - J: lanzar esquirla
